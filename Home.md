@@ -1,6 +1,6 @@
 Welcome to the KeyChain wiki!
 
 # Documentation
-* Add-KeyChainKey
+* [Add-KeyChainKey]
 * Get-KeyChainKey
 * Remove-KeyChainKey
